@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Giving &amp; Partnership | Mountain of Restoration Church Int'l | Kayole</title>
+  <meta name="description" content="Partner with Mountain of Restoration Church Int'l — give towards the Urejesho City Building Campaign, tithes and offerings via M-Pesa Paybill 400200, Account 3679628.">
+  <link rel="icon" type="image/png" href="https://urejeshochurch.org/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>#site-loader{display:none!important}</style></noscript>
+</head>
+<body>
+
+  <div id="site-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <img class="loader-logo" src="https://urejeshochurch.org/logo.png" alt="">
+      <div class="loader-ring"></div>
+      <p class="loader-text">Mountain of Restoration Church Int'l</p>
+      <p class="loader-sub">Giving &amp; Partnership</p>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <a href="tel:+254740317122">&#128222; +254 740 317 122</a>
+      <span class="sep">|</span>
+      <a href="mailto:info@urejeshochurch.org">&#9993;&#65039; info@urejeshochurch.org</a>
+      <span class="sep">|</span>
+      <span>&#128205; Bee Centre, Kayole, Nairobi</span>
+      <span class="topbar-motto">Restoring Lives &bull; Transforming Nations &bull; Advancing God's Kingdom</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Urejesho Church home">
+        <img src="https://urejeshochurch.org/logo.png" alt="MORCI Seal">
+        <span class="brand-text">Urejesho<small>Church Int'l &bull; Kayole</small></span>
+      </a>
+      <nav id="mainNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-sub">
+            <button class="sub-toggle" aria-haspopup="true" aria-expanded="false">Ministries <span class="caret">&#9662;</span></button>
+            <ul class="submenu">
+              <li><a href="ministries.html"><span class="dot"></span> All Ministries</a></li>
+              <li><a href="events.html"><span class="dot"></span> Events &amp; Conferences</a></li>
+            </ul>
+          </li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="media_centre.html">Media Centre</a></li>
+          <li><a href="prayer.html">Prayer</a></li>
+          <li><a class="active" href="giving.html">Giving</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a class="btn btn-gold btn-sm" href="membership.html">Join Us</a></li>
+        </ul>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ BUILDING PROJECT SPOTLIGHT (compact) ============
+         Same FIX #2 pattern: contained card, readable dark gradient. -->
+    <section class="section build-spotlight" style="padding-bottom:0;">
+      <div class="container">
+        <div class="build-card">
+          <div class="build-card-inner">
+            <div class="build-copy">
+              <span class="tag">Building Project Spotlight</span>
+              <h2>Urejesho City — <span>Ekari 34</span></h2>
+              <p>Join Apostles Dr. Peter Nyaga and Rev. Anna Nyaga in building a massive 100,000-capacity state-of-the-art sanctuary and community development hub. Our goal is KSH 500 Million ($3.8 Million USD) to house global revivals and empower generations.</p>
+              <div class="paybill-chips">
+                <div class="paybill-chip">M-PESA PAYBILL<strong>400200</strong></div>
+                <div class="paybill-chip">ACCOUNT NO<strong>3679628</strong></div>
+                <div class="paybill-chip">M-PESA LINES<strong>0746 105 848 &bull; 0740 317 122</strong></div>
+              </div>
+            </div>
+            <div class="build-media">
+              <img src="https://urejeshochurch.org/images/building_campaign.jpg" alt="Building Urejesho City - 100,000 Capacity">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GIVING CALCULATOR ==================== -->
+    <section class="section">
+      <div class="container" style="max-width: 860px;">
+        <div class="section-head">
+          <span class="eyebrow">Giving Calculator</span>
+          <h2>Partner With Us</h2>
+          <p>Select M-Pesa, card, or bank transfer to securely partner.</p>
+        </div>
+
+        <div class="form-card">
+          <form id="givingForm" novalidate>
+            <div class="field mb-2">
+              <label for="give-fund">1. Select Fund Category</label>
+              <select id="give-fund" name="fund">
+                <option>Urejesho City Building Project</option>
+                <option>Tithe (Malachi 3:10)</option>
+                <option>Love Offering</option>
+                <option>Missions &amp; Compassion Outreach</option>
+              </select>
+            </div>
+
+            <div class="field mb-2">
+              <label>2. Select Amount (KES)</label>
+              <div class="pill-group">
+                <input type="radio" name="amount" id="amt1" value="1000"><label for="amt1">1,000/=</label>
+                <input type="radio" name="amount" id="amt2" value="5000" checked><label for="amt2">5,000/=</label>
+                <input type="radio" name="amount" id="amt3" value="10000"><label for="amt3">10,000/=</label>
+                <input type="radio" name="amount" id="amt4" value="50000"><label for="amt4">50,000/=</label>
+              </div>
+            </div>
+            <div class="field mb-2">
+              <label for="give-custom">Or Enter a Custom Amount (KES)</label>
+              <input id="give-custom" name="amount_custom" type="number" min="10" placeholder="e.g. 2500">
+            </div>
+
+            <div class="field mb-2">
+              <label>3. Select Payment Method</label>
+              <div class="pill-group">
+                <input type="radio" name="method" id="m-mpesa" value="mpesa" checked><label for="m-mpesa">M-PESA</label>
+                <input type="radio" name="method" id="m-paybill" value="paybill"><label for="m-paybill">Lipa Na Paybill</label>
+                <input type="radio" name="method" id="m-card" value="card"><label for="m-card">Credit Card</label>
+                <input type="radio" name="method" id="m-bank" value="bank"><label for="m-bank">Bank Transfer</label>
+              </div>
+            </div>
+
+            <div class="method-pane active" data-pane="mpesa">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="give-name">Your Full Name (Optional)</label>
+                  <input id="give-name" name="giver" type="text" placeholder="e.g. Jane Wanjiku">
+                </div>
+                <div class="field">
+                  <label for="give-email">Email Address</label>
+                  <input id="give-email" name="email" type="email" placeholder="you@example.com">
+                </div>
+                <div class="field full">
+                  <label for="give-phone">M-Pesa Phone Number</label>
+                  <input id="give-phone" name="mpesa_phone" type="tel" placeholder="07XX XXX XXX">
+                  <p class="muted mt-1" style="font-size:.8rem;">Simulating Lipa na M-Pesa Paybill 400200 push... you will receive a prompt to enter your SIM PIN on your phone screen.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="method-pane" data-pane="paybill">
+              <div class="fund-summary">
+                <div class="fund-box"><span class="lab">M-Pesa Paybill</span><span class="val">400200</span></div>
+                <div class="fund-box"><span class="lab">Account Number</span><span class="val">3679628</span></div>
+                <div class="fund-box"><span class="lab">Enquiries</span><span class="val" style="font-size:1rem;">0746 105 848<br>0740 317 122</span></div>
+              </div>
+              <p class="muted mt-2" style="font-size:.9rem;">Go to M-Pesa &rarr; Lipa na M-Pesa &rarr; Pay Bill &rarr; Business No. <strong>400200</strong> &rarr; Account No. <strong>3679628</strong> &rarr; Amount &rarr; PIN. You will receive an M-Pesa confirmation SMS instantly.</p>
+            </div>
+
+            <div class="method-pane" data-pane="card">
+              <div class="form-grid">
+                <div class="field full">
+                  <label for="cc-num">Card Number</label>
+                  <input id="cc-num" name="card_number" type="text" inputmode="numeric" placeholder="0000 0000 0000 0000">
+                </div>
+                <div class="field">
+                  <label for="cc-exp">Expiry Date</label>
+                  <input id="cc-exp" name="card_expiry" type="text" placeholder="MM / YY">
+                </div>
+                <div class="field">
+                  <label for="cc-cvv">CVV</label>
+                  <input id="cc-cvv" name="card_cvv" type="password" inputmode="numeric" maxlength="4" placeholder="***">
+                </div>
+              </div>
+            </div>
+
+            <div class="method-pane" data-pane="bank">
+              <div class="receipt">
+                <h4 class="mb-1">MORCI Building Fund Details</h4>
+                <div class="receipt-row"><span>Bank</span><strong>Equity Bank Kenya</strong></div>
+                <div class="receipt-row"><span>Account Name</span><strong>Mountain of Restoration Church Int'l</strong></div>
+                <div class="receipt-row"><span>Account Number</span><strong>3679628</strong></div>
+                <div class="receipt-row"><span>Branch</span><strong>Kayole Junction Branch, Nairobi</strong></div>
+              </div>
+            </div>
+
+            <button class="btn btn-gold btn-block mt-2" type="submit">Process Giving Payment</button>
+          </form>
+        </div>
+
+        <div class="secure-note mt-3">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex:none;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <div>
+            <strong>Secure Gateway.</strong> All transactions are encrypted and securely monitored. Thank you for partnering with Apostle Dr. Peter Nyaga &amp; Rev. Anna Nyaga.
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Giving receipt modal -->
+  <div class="modal-overlay" id="receiptModal">
+    <div class="modal">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <h3 class="center mb-2">Giving Receipt</h3>
+      <div class="receipt">
+        <div class="receipt-row"><span>Partner Giver</span><strong data-rx="name">Friend</strong></div>
+        <div class="receipt-row"><span>Target Fund</span><strong data-rx="fund">—</strong></div>
+        <div class="receipt-row"><span>Paid Via</span><strong data-rx="method">—</strong></div>
+        <div class="receipt-row"><span>Date</span><strong data-rx="date">—</strong></div>
+        <div class="receipt-row"><span>Total Gift</span><strong data-rx="amount">—</strong></div>
+        <div class="receipt-row"><span>Reference</span><strong data-rx="ref">—</strong></div>
+      </div>
+      <p class="muted mt-2" style="font-size:.82rem;">God bless you for sowing into restoration. M-Pesa confirmations arrive by SMS from Safaricom.</p>
+      <div class="btn-row mt-2" style="justify-content:center;">
+        <button class="btn btn-purple btn-sm" data-print>Print Receipt</button>
+        <button class="btn btn-outline-dark btn-sm modal-close">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="https://urejeshochurch.org/logo.png" alt="MORCI Seal">
+          <span>Urejesho Church</span>
+        </div>
+        <p>Mountain of Restoration Church Int'l &mdash; a Christ-centered, Spirit-filled, Bible-believing ministry at Bee Centre, Kayole, Nairobi.</p>
+        <div class="social-row">
+          <a href="https://www.youtube.com/@UREJESHOCHURCH" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+          </a>
+          <a href="https://web.facebook.com/profile.php?id=100083271372868" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3v-3.5h3V9.4c0-3 1.8-4.7 4.6-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 1-2 2v2.5h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>
+          </a>
+          <a href="https://wa.me/254740317122" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.3 1.3-1.8 1.3-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l1.1-1.3c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="founder.html">Our Leadership</a></li>
+          <li><a href="ministries.html">Ministries</a></li>
+          <li><a href="events.html">Events &amp; Conferences</a></li>
+          <li><a href="media_centre.html">Media Centre</a></li>
+          <li><a href="membership.html">Membership</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service Times</h4>
+        <ul class="footer-links">
+          <li>Sunday Chains Break &mdash; 10:00 AM</li>
+          <li>Wednesday Midweek &mdash; 3:00 PM</li>
+          <li>Friday Deliverance &mdash; 2:00 PM</li>
+          <li>Night Prayers (Online) &mdash; 11:00 PM</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li>Bee Centre, Kayole &mdash; Next to Shell Petrol Station, Nairobi</li>
+          <li><a href="tel:+254740317122">+254 740 317 122</a></li>
+          <li><a href="mailto:info@urejeshochurch.org">info@urejeshochurch.org</a></li>
+          <li>M-Pesa Paybill <strong style="color:#fbbf24;">400200</strong>, Acc <strong style="color:#fbbf24;">3679628</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="container">
+        <span>&copy; <span data-year>2026</span> Mountain of Restoration Church Int'l. All rights reserved.</span>
+        <span>Restoring Lives &bull; Transforming Nations</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" aria-label="Back to top">&#8679;</button>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prayer Portal | Urejesho Church | Kayole</title>
+  <meta name="description" content="Submit your prayer request to the pastoral team of Urejesho Church, Bee Centre Kayole, or pray for others on our live prayer wall.">
+  <link rel="icon" type="image/png" href="https://urejeshochurch.org/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript><style>#site-loader{display:none!important}</style></noscript>
+</head>
+<body>
+
+  <div id="site-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <img class="loader-logo" src="https://urejeshochurch.org/logo.png" alt="">
+      <div class="loader-ring"></div>
+      <p class="loader-text">Mountain of Restoration Church Int'l</p>
+      <p class="loader-sub">Prayer Portal</p>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <a href="tel:+254740317122">&#128222; +254 740 317 122</a>
+      <span class="sep">|</span>
+      <a href="mailto:info@urejeshochurch.org">&#9993;&#65039; info@urejeshochurch.org</a>
+      <span class="sep">|</span>
+      <span>&#128205; Bee Centre, Kayole, Nairobi</span>
+      <span class="topbar-motto">Restoring Lives &bull; Transforming Nations &bull; Advancing God's Kingdom</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Urejesho Church home">
+        <img src="https://urejeshochurch.org/logo.png" alt="MORCI Seal">
+        <span class="brand-text">Urejesho<small>Church Int'l &bull; Kayole</small></span>
+      </a>
+      <nav id="mainNav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="has-sub">
+            <button class="sub-toggle" aria-haspopup="true" aria-expanded="false">Ministries <span class="caret">&#9662;</span></button>
+            <ul class="submenu">
+              <li><a href="ministries.html"><span class="dot"></span> All Ministries</a></li>
+              <li><a href="events.html"><span class="dot"></span> Events &amp; Conferences</a></li>
+            </ul>
+          </li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="media_centre.html">Media Centre</a></li>
+          <li><a class="active" href="prayer.html">Prayer</a></li>
+          <li><a href="giving.html">Giving</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta"><a class="btn btn-gold btn-sm" href="membership.html">Join Us</a></li>
+        </ul>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Standing in Faith</span>
+        <h1>Prayer Requests &amp; Support</h1>
+        <p>Submit your prayer request to our pastoral team, or pray for others on our live prayer wall.</p>
+        <p class="breadcrumb"><a href="index.html">Home</a> &rsaquo; Prayer Portal</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split" style="align-items:flex-start;">
+        <div>
+          <div class="form-card">
+            <h3 class="mb-1">Submit Prayer Request</h3>
+            <p class="muted mb-2" style="font-size:.92rem;">Let us join you in believing God for breakthroughs, healing, or guidance.</p>
+            <form data-form data-whatsapp="254740317122" data-subject="Prayer Request">
+              <div class="form-grid">
+                <div class="field">
+                  <label for="pr-name">Your Full Name (leave blank for Anonymous)</label>
+                  <input id="pr-name" name="Name" type="text" placeholder="Anonymous">
+                </div>
+                <div class="field">
+                  <label for="pr-email">Email Address</label>
+                  <input id="pr-email" name="Email" type="email" required placeholder="you@example.com">
+                </div>
+                <div class="field">
+                  <label for="pr-phone">Phone Number (Optional)</label>
+                  <input id="pr-phone" name="Phone" type="tel" placeholder="07XX XXX XXX">
+                </div>
+                <div class="field">
+                  <label for="pr-cat">Prayer Category</label>
+                  <select id="pr-cat" name="Category">
+                    <option>Physical/Mental Healing</option>
+                    <option>Family &amp; Restoration</option>
+                    <option>Career &amp; Finances</option>
+                    <option>Spiritual Deliverance</option>
+                    <option>Salvation / Faith Dedication</option>
+                    <option>Other / General Needs</option>
+                  </select>
+                </div>
+                <div class="field full">
+                  <label for="pr-desc">Describe your request</label>
+                  <textarea id="pr-desc" name="Request" required placeholder="Share your heart with us..."></textarea>
+                </div>
+                <div class="full check-field">
+                  <input type="checkbox" id="pr-private">
+                  <label for="pr-private">Keep this request strictly PRIVATE (Pastors only). If unchecked, your request will be placed on our live prayer wall below where other members can pray for you.</label>
+                </div>
+                <div class="full">
+                  <button class="btn btn-purple btn-block" type="submit">Send Prayer Request</button>
+                </div>
+              </div>
+            </form>
+            <div class="form-success">Request submitted successfully! Sincere prayers are raised. Our team may reach out via WhatsApp for follow-up.</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <div class="card-icon">&#128591;</div>
+            <h3>Urgent? Pray With Us Now</h3>
+            <p>Our intercession lines are open. Reach the altar directly on WhatsApp or join the nightly 11:00 PM online prayers.</p>
+            <div class="btn-row mt-2">
+              <a class="btn btn-gold btn-sm" href="https://wa.me/254740317122?text=Hello%20Urejesho%20Church,%20please%20pray%20with%20me" target="_blank" rel="noopener">WhatsApp the Altar</a>
+              <a class="btn btn-outline-dark btn-sm" href="media_centre.html">Night Prayers Stream</a>
+            </div>
+          </div>
+          <div class="card mt-2">
+            <div class="card-icon">&#128197;</div>
+            <h3>Prayer Altar Times</h3>
+            <p>Tuesday Prayer &amp; Fasting with Rev. Anna Nyaga &bull; Wednesday Midweek 3:00 PM &bull; Daily Night Prayers online 11:00 PM EAT.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LIVE PRAYER WALL ===================== -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Active Wall</span>
+          <h2>The Live Prayer Wall</h2>
+          <p>Click &ldquo;I prayed for this&rdquo; to let them know they are supported in prayer!</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card wall-card">
+            <div class="wall-top"><span class="wall-tag">Healing</span><span class="wall-when">Today</span></div>
+            <h4>By: Anonymous</h4>
+            <blockquote class="mt-1">Please pray for my mother who is undergoing surgery next Tuesday. We believe in God for complete restoration and healing.</blockquote>
+            <div>
+              <button class="prayed-btn" data-wall="1" data-base="42">I prayed for this</button>
+              <span class="prayed-count"><strong data-wall-count>42</strong> intercessions raised</span>
+            </div>
+          </article>
+          <article class="card wall-card">
+            <div class="wall-top"><span class="wall-tag">Employment</span><span class="wall-when">Yesterday</span></div>
+            <h4>By: Mary Achieng</h4>
+            <blockquote class="mt-1">I have been seeking a job for over a year. Standing on Joel 2:25, believing God to restore my career this month.</blockquote>
+            <div>
+              <button class="prayed-btn" data-wall="2" data-base="18">I prayed for this</button>
+              <span class="prayed-count"><strong data-wall-count>18</strong> intercessions raised</span>
+            </div>
+          </article>
+          <article class="card wall-card">
+            <div class="wall-top"><span class="wall-tag">Family</span><span class="wall-when">2 days ago</span></div>
+            <h4>By: Ezekiel Omwamba</h4>
+            <blockquote class="mt-1">Requesting prayers for my son who has strayed away from faith. Praying for spiritual deliverance and restoration.</blockquote>
+            <div>
+              <button class="prayed-btn" data-wall="3" data-base="29">I prayed for this</button>
+              <span class="prayed-count"><strong data-wall-count>29</strong> intercessions raised</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="https://urejeshochurch.org/logo.png" alt="MORCI Seal">
+          <span>Urejesho Church</span>
+        </div>
+        <p>Mountain of Restoration Church Int'l &mdash; a Christ-centered, Spirit-filled, Bible-believing ministry at Bee Centre, Kayole, Nairobi.</p>
+        <div class="social-row">
+          <a href="https://www.youtube.com/@UREJESHOCHURCH" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+          </a>
+          <a href="https://web.facebook.com/profile.php?id=100083271372868" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3v-3.5h3V9.4c0-3 1.8-4.7 4.6-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 1-2 2v2.5h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>
+          </a>
+          <a href="https://wa.me/254740317122" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.3 1.3-1.8 1.3-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l1.1-1.3c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="founder.html">Our Leadership</a></li>
+          <li><a href="ministries.html">Ministries</a></li>
+          <li><a href="events.html">Events &amp; Conferences</a></li>
+          <li><a href="media_centre.html">Media Centre</a></li>
+          <li><a href="membership.html">Membership</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service Times</h4>
+        <ul class="footer-links">
+          <li>Sunday Chains Break &mdash; 10:00 AM</li>
+          <li>Wednesday Midweek &mdash; 3:00 PM</li>
+          <li>Friday Deliverance &mdash; 2:00 PM</li>
+          <li>Night Prayers (Online) &mdash; 11:00 PM</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li>Bee Centre, Kayole &mdash; Next to Shell Petrol Station, Nairobi</li>
+          <li><a href="tel:+254740317122">+254 740 317 122</a></li>
+          <li><a href="mailto:info@urejeshochurch.org">info@urejeshochurch.org</a></li>
+          <li>M-Pesa Paybill <strong style="color:#fbbf24;">400200</strong>, Acc <strong style="color:#fbbf24;">3679628</strong></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="container">
+        <span>&copy; <span data-year>2026</span> Mountain of Restoration Church Int'l. All rights reserved.</span>
+        <span>Restoring Lives &bull; Transforming Nations</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="toTop" aria-label="Back to top">&#8679;</button>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
